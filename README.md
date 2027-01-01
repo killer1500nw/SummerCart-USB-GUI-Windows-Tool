@@ -4,6 +4,10 @@ A portable Windows app for copying Nintendo 64 ROMs and companion files to the m
 
 ![ROM transfer queue with three example ROMs](docs/images/rom-transfer.png)
 
+## Back up your saves and microSD card
+
+Before copying files or updating the menu or firmware, copy the contents of your microSD card to your PC or another drive. Back up any game saves stored separately and check that you can read the backup. A transfer can overwrite a file with the same name. The menu and firmware backup options each save only the component being updated.
+
 ## Get started
 
 1. From the GitHub release assets, download the ZIP ending in **windows-x64.zip**. Extract it and run **SummerCartUSB.exe** on 64-bit Windows with .NET Framework 4.8.
@@ -47,4 +51,12 @@ python build.py
 
 The script smoke-tests the packaged GUI and the embedded deployer without accessing a cartridge. It writes the Windows ZIP and its SHA-256 checksum under dist. Push the repository to GitHub with Actions enabled. Pushing a tag matching the version in VERSION runs the same build and creates a draft prerelease with both assets attached. Review the draft and publish it when ready.
 
-Independent utility. The bundled deployer is maintained by the SummerCart64 project. See [third-party notices](notices/THIRD-PARTY.md).
+## Credits and third-party software
+
+[killer1500nw](https://github.com/killer1500nw) maintains this independent Windows GUI. Credit for SummerCart64 and the command-line tool that communicates with the cartridge goes to **Polprzewodnikowy (Mateusz Faderewski) and the SummerCart64 contributors**. This GUI bundles their unmodified Windows x64 `sc64deployer.exe` from SummerCart64 v2.20.2.
+
+[Upstream release](https://github.com/Polprzewodnikowy/SummerCart64/releases/tag/v2.20.2) · [Matching source and build instructions](https://github.com/Polprzewodnikowy/SummerCart64/tree/v2.20.2) · [Third-party notices](notices/THIRD-PARTY.md) · [GNU GPL v3 licence text](notices/GPL-3.0.txt)
+
+## Data loss and liability
+
+You are responsible for maintaining backups of your data. To the extent permitted by applicable law, the authors and maintainers of this GUI provide it as is, without warranty, and accept no liability for lost, overwritten or corrupted data, including game saves, or for the cost of recovering it. This applies to file transfers, menu updates and firmware updates. You retain all rights and remedies that applicable law protects from exclusion, including any applicable guarantees under the Australian Consumer Law.
