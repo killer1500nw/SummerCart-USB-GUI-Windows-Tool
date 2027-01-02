@@ -1,5 +1,6 @@
 # SummerCart USB
 A simple app that lets you transfer ROMs via a USB cable connected to a compatible SummerCart 64. Just plug any any cable that can support data transfer. Can also update firmware and menus. 
+Your SummerCart 64 must have a USB plug on it.
 A portable Windows app for copying Nintendo 64 ROMs and companion files to the microSD card in a SummerCart64 through USB. The Windows executable includes sc64deployer 2.20.2 and works offline.
 
 ![ROM transfer queue with three example ROMs](docs/images/rom-transfer.png)
